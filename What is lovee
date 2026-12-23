@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>What is lovee</title>
+</head>
+<body style="margin: 0; background: #1e1f22; color: #fff; font-family: sans-serif; display: flex; flex-direction: column; justify-content: center; align-items: center; height: 100vh; text-align: center;">
+  <h2>Haddaway - What is Love Animated</h2>
+  <button id="openBtn" style="padding: 16px 24px; font-size: 18px; border-radius: 8px; border: none; background: #5865F2; color: white; cursor: pointer;">
+    Open Video on YouTube
+  </button>
+
+  <script type="module">
+    import { DiscordSDK } from "https://esm.sh";
+    const discordSdk = new DiscordSDK("1585106734308130838");
+    await discordSdk.ready();
+
+    document.getElementById("openBtn").onclick = () => {
+      discordSdk.commands.openExternalLink({
+        url: "https://youtu.be"
+      });
+    };
+  </script>
+</body>
+</html>
